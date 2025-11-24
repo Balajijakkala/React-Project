@@ -18,6 +18,9 @@ body {
   color: white;
   padding: 1.5rem;
   text-align: center;
+  position: relative;
+  text-align: center;
+  padding-top: 20px;
 }
 .recipe-header h2 {
   margin: 0 0 0.5rem 0;
@@ -59,4 +62,28 @@ body {
   height: 100px;
   width: 100px;
   padding-top: 10px;
+}
+.btn {
+  position: absolute;
+  top: 20px;
+  left: 10px;
+  cursor: pointer;
+  height: 50px;
+  width: 50px;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 12px;
+}
+.btn2 {
+  position: absolute;
+  top: 20px;
+  right: 10px;
+  cursor: pointer;
+  height: 50px;
+  width: 50px;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 12px;
 }
